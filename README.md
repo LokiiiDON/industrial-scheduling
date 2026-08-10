@@ -158,5 +158,5 @@ python train_ppo.py          # PPO training
 
 ## Author
 
-Tang Duan (Loki) — Graduate School of Information Science and Engineering, Ritsumeikan University  
-Research supervised under Prof. Kaihara Lab
+Tang Duan (Lauren) — Graduate School of Information Science and Engineering, Ritsumeikan University  
+
